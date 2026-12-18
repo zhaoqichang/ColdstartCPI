@@ -144,7 +144,17 @@ if __name__ == "__main__":
         train_dataset_load, valid_dataset_load, test_dataset_load = load_scenario_dataset(DATASET, scenarios, i_fold, batch_size=Batch_size)
 
         """ create model"""
-        model = ColdstartCPI(unify_num=512,head_num=4,dataset = "BindingDB")
+        if scenarios == "warm_start":
+            model = ColdstartCPI(
+                unify_num=512,
+                head_num=4,
+                dataset="BindingDB"
+                )
+        else:
+            model = ColdstartCPI(
+                unify_num=512,
+                head_num=4
+                )
         # model = nn.DataParallel(model)
         model = model.cuda()
         Loss = nn.CrossEntropyLoss(weight=None)
