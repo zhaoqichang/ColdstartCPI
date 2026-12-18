@@ -122,8 +122,8 @@ if __name__ == "__main__":
     validation = True
     Epoch = 500
     Batch_size = 256
-    Learning_rate = 3e-4
-    Early_stopping_patience = 25
+    Learning_rate = 1e-4
+    Early_stopping_patience = 20
     """Load preprocessed data."""
     DATASET = "BindingDB"
     print("Train on {}".format(DATASET))
