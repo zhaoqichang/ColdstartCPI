@@ -124,7 +124,7 @@ if __name__ == "__main__":
     Epoch = 5000
     Batch_size = 256
     Learning_rate = 0.0001
-    Early_stopping_patience = 5000
+    Early_stopping_patience = 20
     """Load preprocessed data."""
     DATASET = "BioSNAP"
     print("Train on {}".format(DATASET))
