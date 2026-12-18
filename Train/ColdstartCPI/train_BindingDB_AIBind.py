@@ -131,7 +131,7 @@ if __name__ == "__main__":
     validation = True
     Epoch = 500
     Batch_size = 256
-    Learning_rate = 0.00001
+    Learning_rate = 0.0001
     Early_stopping_patience = 20
     """Load preprocessed data."""
     DATASET = "BindingDB_AIBind"
