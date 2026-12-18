@@ -215,7 +215,7 @@ class MolTrans_pretrain(nn.Sequential):
         i_v = torch.unsqueeze(i_v, 1)
         # print(i_v.shape)
 
-        i_v = F.dropout(i_v, p=self.dropout_rate)
+        i_v = F.dropout(i_v, p=self.dropout_rate，training=self.training)
 
         # f = self.icnn2(self.icnn1(i_v))
         f = self.icnn(i_v)
